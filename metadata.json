@@ -1,0 +1,6 @@
+{
+  "name": "Mantissa",
+  "description": "Precision scientific calculator with natural expression editing, exact fractions, history and variables, 2D graphing, equation solvers, unit conversion, statistics, and programmer mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
