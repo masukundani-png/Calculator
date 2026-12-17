@@ -1,4 +1,4 @@
-# Mantissa
+# Nexus Scientific Pro
 
 Precision scientific calculator for the browser, with natural expression editing, exact fractions, history and variables.
 
