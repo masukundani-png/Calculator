@@ -27,3 +27,9 @@ React, TypeScript, Vite and an Express server (`server.ts`).
 npm install
 npm run dev
 ```
+
+## Live demo
+
+Published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`: https://masukundani-png.github.io/Calculator/
+
+The Pages build is static, so it has no server: Google sign-in, cloud history and the AI assistant need `server.ts` and are unavailable there. History, saved items and variables are kept in the browser instead. One-time setup: Settings > Pages > Source: "GitHub Actions".

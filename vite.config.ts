@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Set VITE_BASE (e.g. /Calculator/) when serving from a sub-path such as GitHub Pages.
+    base: process.env.VITE_BASE || '/',
     plugins: [
       react(),
       tailwindcss(),
