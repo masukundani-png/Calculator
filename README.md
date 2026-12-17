@@ -1,0 +1,29 @@
+# Mantissa
+
+Precision scientific calculator for the browser, with natural expression editing, exact fractions, history and variables.
+
+**Status:** private project, not deployed.
+
+## Features
+
+- **Scientific calculator** with a decimal engine for precise arithmetic
+- **Graphing** with graph analysis
+- **Algebra and calculus** tools, including equation solvers
+- **Complex numbers**
+- **Statistics**
+- **Financial** calculations
+- **Unit conversion**
+- **Programmer mode**
+- **History** and **settings**
+- **AI assistant** panel (uses the Gemini API through the server)
+
+## Stack
+
+React, TypeScript, Vite and an Express server (`server.ts`).
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
